@@ -1,0 +1,86 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<!-- 
+ + player.css在最前面
+   - 首先设定border-box
+ + player.js在最前面
+   - player.js加载缺省的prism.css 
+   - player.css中prism.css覆盖缺省值
+-->
+<script src="/scripts/old.player.js"></script>
+<link type="text/css" rel="stylesheet" href="/scripts/old.player.css">
+</head>
+<body>
+</body>
+<script>
+var info = {
+  'type':'book',
+  'title':'Linux中的进程管理',
+  'items':[
+    {'type':'static', 'title':'课程概述', 'no':0, 'repoID':null},
+    {"type":"section", "title":"创建进程", "no":-1, "items":[
+      {'type':'static', 'title':'进程的定义', 'no':1, 'repoID':null},
+      {'type':'static', 'title':'进程的属性', 'no':2, 'repoID':null},
+      {'type':'static', 'title':'getpid原型', 'no':3, 'repoID':null},
+      {'type':'static', 'title':'getpid例子', 'no':4, 'repoID':null},
+      {'type':'static', 'title':'fork原型', 'no':5, 'repoID':null},
+      {"type":"section", "title":"例子1", "no":-1, "items":[
+        {'type':'tabs', 'title':'运行', 'no':6, 'repoID':null},
+        {'type':'tabs', 'title':'解释', 'no':7, 'repoID':null},
+        {'type':'static', 'title':'总结', 'no':8, 'repoID':null}
+      ]},
+      {"type":"section", "title":"例子2", "no":-1, "items":[
+        {'type':'tabs', 'title':'运行', 'no':9, 'repoID':null},
+        {'type':'tabs', 'title':'解释', 'no':10, 'repoID':null},
+        {'type':'static', 'title':'总结', 'no':11, 'repoID':null}
+      ]}
+    ]},
+    {"type":"section", "title":"进程特性", "no":-1, "items":[
+      {'type':'static', 'title':'并发特性', 'no':12, 'repoID':null},
+      {'type':'tabs', 'title':'并发例子', 'no':13, 'repoID':null},
+      {'type':'static', 'title':'fork的实现细节', 'no':14, 'repoID':null},
+      {'type':'static', 'title':'隔离特性', 'no':15, 'repoID':null},
+      {'type':'tabs', 'title':'隔离例子', 'no':16, 'repoID':null}
+    ]},
+    {"type":"section", "title":"装入程序", "no":-1, "items":[
+      {'type':'static', 'title':'命令行参数', 'no':17, 'repoID':null},
+      {'type':'tabs', 'title':'命令行演示', 'no':18, 'repoID':null},
+      {'type':'single', 'title':'绝对路径和命令名', 'no':19, 'repoID':null},
+      {"type":"section", "title":"execlp", "no":-1, "items":[
+        {'type':'static', 'title':'execl原型', 'no':20, 'repoID':null},
+        {'type':'tabs', 'title':'execl例子', 'no':21, 'repoID':null},
+        {'type':'tabs', 'title':'execl解释', 'no':22, 'repoID':null},
+        {'type':'static', 'title':'execlp原型', 'no':23, 'repoID':null},
+        {'type':'tabs', 'title':'execlp例子', 'no':24, 'repoID':null}
+      ]},
+      {"type":"section", "title":"execvp", "no":-1, "items":[
+        {'type':'static', 'title':'execv原型', 'no':25, 'repoID':null},
+        {'type':'tabs', 'title':'execv例子', 'no':26, 'repoID':null},
+        {'type':'tabs', 'title':'execv解释', 'no':27, 'repoID':null},
+        {'type':'static', 'title':'execvp原型', 'no':28, 'repoID':null},
+        {'type':'tabs', 'title':'execvp例子', 'no':29, 'repoID':null}
+      ]}
+    ]},
+    {"type":"section", "title":"退出进程", "no":-1, "items":[
+      {'type':'static', 'title':'exit原型', 'no':30, 'repoID':null},
+      {'type':'tabs', 'title':'exit例子', 'no':31, 'repoID':null},
+      {'type':'tabs', 'title':'main函数中返回', 'no':32, 'repoID':null},
+      {'type':'tabs', 'title':'隐式调用exit', 'no':33, 'repoID':null},
+      {'type':'static', 'title':'atexit原型', 'no':34, 'repoID':null},
+      {'type':'tabs', 'title':'atexit例子', 'no':35, 'repoID':null}
+    ]},
+    {"type":"section", "title":"等待进程", "no":-1, "items":[
+      {'type':'static', 'title':'wait原型', 'no':36, 'repoID':null},
+      {'type':'static', 'title':'退出码', 'no':37, 'repoID':null},
+      {'type':'tabs', 'title':'例子1', 'no':38, 'repoID':null},
+      {'type':'tabs', 'title':'例子2', 'no':39, 'repoID':null}
+    ]}
+  ]
+}; 
+$(function() {
+  main("/proc", info);
+});
+</script>
+</html>

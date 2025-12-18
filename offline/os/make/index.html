@@ -1,0 +1,40 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="user-scalable=no">
+</head>
+<body>
+</body>
+
+<script src="/scripts/cdload.js"></script>
+<script>
+let cJson = {"type":"index", "title":"Makefile 入门", "items":[
+    {"type":"static", "title":"课程目标", "path":"@intro.js"},
+    {"type":"index", "title":"手动编译", "items":[
+        {"type":"dynamic", "title":"源代码简介", "path":"hand/@intro.js"},
+        {"type":"dynamic", "title":"手工编译", "path":"hand/@cc.js"},
+        {"type":"dynamic", "title":"保存到脚本", "path":"hand/@sh.js"},
+        {"type":"dynamic", "title":"脚本的缺点", "path":"hand/@short.js"}
+    ]},
+    {"type":"index", "title":"基本概念", "items":[
+        {"type":"static", "title":"Makefile 是什么", "path":"basis/@def0.js"},
+        {"type":"static", "title":"make 是什么", "path":"basis/@def1.js"},
+        {"type":"dynamic", "title":"依赖关系", "path":"basis/dep/@this.js"},
+        {"type":"dynamic", "title":"规则", "path":"basis/@rule.js"},
+        {"type":"dynamic", "title":"修改单个文件", "path":"basis/@modify.js"},
+        {"type":"dynamic", "title":"clean 规则", "path":"basis/@clean.js"}
+    ]},
+    {"type":"index", "title":"变量", "items":[
+        {"type":"static", "title":"概念", "path":"var/@def.js"},
+        {"type":"dynamic", "title":"基本使用", "path":"var/@basis.js"},
+        {"type":"dynamic", "title":"修改变量", "path":"var/@modify.js"},
+        {"type":"static", "title":"特殊变量", "path":"var/@special.js"}
+    ]},
+    {"type":"dynamic", "title":"规则匹配", "path":"@rule.js"}
+]}; 
+cdload(function() {
+    cdplay(cJson);
+});
+</script>
+</html>

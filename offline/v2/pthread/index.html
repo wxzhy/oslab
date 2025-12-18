@@ -1,0 +1,56 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<!-- 
+ + player.css在最前面
+   - 首先设定border-box
+ + player.js在最前面
+   - player.js加载缺省的prism.css 
+   - player.css中prism.css覆盖缺省值
+-->
+<script src="/scripts/old.player.js"></script>
+<link type="text/css" rel="stylesheet" href="/scripts/old.player.css">
+</head>
+<body>
+</body>
+<script>
+var info = {
+  'type':'book',
+  'title':'Linux中的线程管理',
+  'items':[
+    {'type':'static', 'title':'课程概述', 'no':0, 'repoID':null},
+    {"type":"section", "title":"创建线程", "no":-1, "items":[
+      {'type':'static', 'title':'创建线程', 'no':1, 'repoID':null},
+      {'type':'tabs', 'title':'例子１', 'no':2, 'repoID':null},
+      {'type':'static', 'title':'线程参数', 'no':3, 'repoID':null},
+      {'type':'static', 'title':'参数类型', 'no':4, 'repoID':null},
+      {'type':'tabs', 'title':'例子2', 'no':5, 'repoID':null}
+    ]},
+    {"type":"section", "title":"等待线程", "no":-1, "items":[
+      {'type':'static', 'title':'等待线程', 'no':6, 'repoID':null},
+      {'type':'tabs', 'title':'例子１', 'no':7, 'repoID':null},
+      {'type':'static', 'title':'线程返回值', 'no':8, 'repoID':null},
+      {'type':'tabs', 'title':'例子2', 'no':9, 'repoID':null}
+    ]},
+    {"type":"section", "title":"线程互斥", "no":-1, "items":[
+      {'type':'static', 'title':'初始化互斥量', 'no':10, 'repoID':null},
+      {'type':'static', 'title':'加锁解锁', 'no':11, 'repoID':null},
+      {'type':'tabs', 'title':'不使用互斥量', 'no':12, 'repoID':null},
+      {'type':'tabs', 'title':'使用互斥量', 'no':13, 'repoID':null}
+    ]},
+    {"type":"section", "title":"条件变量", "no":-1, "items":[
+      {'type':'static', 'title':'初始化', 'no':14, 'repoID':null},
+      {'type':'static', 'title':'等待', 'no':15, 'repoID':null},
+      {'type':'static', 'title':'唤醒线程', 'no':16, 'repoID':null},
+      {'type':'single', 'title':'共享缓冲区', 'no':17, 'repoID':null},
+      {'type':'tabs', 'title':'例子1', 'no':18, 'repoID':null},
+      {'type':'tabs', 'title':'例子2', 'no':19, 'repoID':null}
+    ]}
+  ]
+}; 
+$(function() {
+  main("/pthread", info);
+});
+</script>
+</html>

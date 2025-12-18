@@ -1,0 +1,25 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="user-scalable=no">
+</head>
+<body>
+</body>
+
+<script src="/scripts/cdload.js"></script>
+<script>
+let cJson = {"type":"index", "title":"job1", "items":[
+    {"type":"static", "title":"提交的目录结构", "path":"@arch.js"},
+    {"type":"dynamic", "title":"cat.c", "path":"@cat.js"},
+    {"type":"dynamic", "title":"cp.c", "path":"@cp.js"},
+    {"type":"static", "title":"openddir 函数", "path":"@opendir.js"},
+    {"type":"static", "title":"stat 系统调用", "path":"@stat.js"},
+    {"type":"dynamic", "title":"ls.c", "path":"@ls.js"},
+    {"type":"dynamic", "title":"grep.c", "path":"@grep.js"}
+]}; 
+cdload(function() {
+    cdplay(cJson);
+});
+</script>
+</html>

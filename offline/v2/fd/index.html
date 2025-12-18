@@ -1,0 +1,67 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<!-- 
+ + player.css在最前面
+   - 首先设定border-box
+ + player.js在最前面
+   - player.js加载缺省的prism.css 
+   - player.css中prism.css覆盖缺省值
+-->
+<script src="/scripts/old.player.js"></script>
+<link type="text/css" rel="stylesheet" href="/scripts/old.player.css">
+</head>
+<body>
+</body>
+<script>
+var info = {
+  'type':'book',
+  'title':'Linux中的文件描述符',
+  'items':[
+    {'type':'static', 'title':'课程概述', 'no':0, 'repoID':null},
+    {"type":"section", "title":"概念", "no":-1, "items":[
+      {'type':'static', 'title':'文件描述符', 'no':1, 'repoID':null},
+      {'type':'static', 'title':'系统调用', 'no':2, 'repoID':null},
+      {'type':'tabs', 'title':'访问文件', 'no':3, 'repoID':null}
+    ]},
+    {"type":"section", "title":"内核实现", "no":-1, "items":[
+      {'type':'static', 'title':'简介', 'no':4, 'repoID':null},
+      {'type':'static', 'title':'索引节点', 'no':5, 'repoID':null},
+      {'type':'static', 'title':'file结构体', 'no':6, 'repoID':null},
+      {'type':'static', 'title':'文件描述符表', 'no':7, 'repoID':null},
+      {'type':'static', 'title':'打开文件的过程', 'no':8, 'repoID':null},
+      {'type':'static', 'title':'进程控制块', 'no':9, 'repoID':null},
+      {'type':'static', 'title':'私有的文件描述符表', 'no':10, 'repoID':null},
+      {'type':'tabs', 'title':'验证私有性', 'no':11, 'repoID':null}
+    ]},
+    {"type":"section", "title":"标准输入和输出", "no":-1, "items":[
+      {'type':'static', 'title':'简介', 'no':12, 'repoID':null},
+      {'type':'tabs', 'title':'预定义的文件描述符', 'no':13, 'repoID':null},
+      {'type':'tabs', 'title':'新打开文件', 'no':14, 'repoID':null}
+    ]},
+    {"type":"section", "title":"描述符继承", "no":-1, "items":[
+      {'type':'static', 'title':'fork系统调用', 'no':15, 'repoID':null},
+      {'type':'tabs', 'title':'验证', 'no':16, 'repoID':null}
+    ]},
+    {"type":"section", "title":"系统调用dup", "no":-1, "items":[
+      {'type':'static', 'title':'dup原型', 'no':17, 'repoID':null},
+      {'type':'single', 'title':'dup图示', 'no':18, 'repoID':null},
+      {'type':'static', 'title':'dup2原型', 'no':19, 'repoID':null},
+      {'type':'tabs', 'title':'显式输出至log文件', 'no':20, 'repoID':null},
+      {'type':'tabs', 'title':'重定向至log文件', 'no':21, 'repoID':null}
+    ]},
+    {"type":"section", "title":"系统调用pipe", "no":-1, "items":[
+      {'type':'static', 'title':'pipe原型', 'no':22, 'repoID':null},
+      {'type':'static', 'title':'pipe图示', 'no':23, 'repoID':null},
+      {'type':'tabs', 'title':'例子1', 'no':24, 'repoID':null},
+      {'type':'tabs', 'title':'例子2', 'no':25, 'repoID':null},
+      {'type':'tabs', 'title':'例子3', 'no':26, 'repoID':null}
+    ]}
+  ]
+}; 
+$(function() {
+  main("/fd", info);
+});
+</script>
+</html>

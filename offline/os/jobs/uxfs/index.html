@@ -1,0 +1,21 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="user-scalable=no">
+</head>
+<body>
+</body>
+
+<script src="/scripts/cdload.js"></script>
+<script>
+let cJson = {"type":"index", "title":"作业", "items":[
+    {"type":"static", "title":"提交的目录结构", "path":"@arch.js"},
+    {"type":"static", "title":"任务说明", "path":"@task.js"},
+    {"type":"dynamic", "title":"功能演示", "path":"@demo.js"}
+]}; 
+cdload(function() {
+    cdplay(cJson);
+});
+</script>
+</html>

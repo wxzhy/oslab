@@ -1,0 +1,75 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<!-- 
+ + player.css在最前面
+   - 首先设定border-box
+ + player.js在最前面
+   - player.js加载缺省的prism.css 
+   - player.css中prism.css覆盖缺省值
+-->
+<script src="/scripts/old.player.js"></script>
+<link type="text/css" rel="stylesheet" href="/scripts/old.player.css">
+</head>
+<body>
+</body>
+<script>
+var info = {
+  'type':'book',
+  'title':'vim入门',
+  'items':[
+    {'type':'static', 'title':'课程目标', 'no':0, 'repoID':null},
+    {"type":"section", "title":"vim简介", "no":-1, "items":[
+      {'type':'static', 'title':'vim是什么', 'no':1, 'repoID':null},
+      {'type':'static', 'title':'vim的缺点', 'no':2, 'repoID':null},
+      {'type':'static', 'title':'vim的优点', 'no':3, 'repoID':null},
+      {'type':'static', 'title':'学习vim的必要性', 'no':4, 'repoID':null}
+    ]},
+    {"type":"section", "title":"编辑模式", "no":-1, "items":[
+      {'type':'static', 'title':'引入编辑模式', 'no':5, 'repoID':null},
+      {'type':'static', 'title':'三种编辑模式', 'no':6, 'repoID':null},
+      {'type':'static', 'title':'模式转换', 'no':7, 'repoID':null}
+    ]},
+    {"type":"section", "title":"启动和退出", "no":-1, "items":[
+      {'type':'static', 'title':'启动vim', 'no':8, 'repoID':null},
+      {'type':'static', 'title':'退出vim', 'no':9, 'repoID':null},
+      {'type':'single', 'title':'命令q和q!', 'no':10, 'repoID':null}
+    ]},
+    {"type":"section", "title":"创建文件", "no":-1, "items":[
+      {'type':'static', 'title':'创建文件的方式', 'no':11, 'repoID':null},
+      {'type':'static', 'title':'保存命令', 'no':12, 'repoID':null},
+      {'type':'single', 'title':'带参数启动vi', 'no':13, 'repoID':null},
+      {'type':'single', 'title':'不带参数启动vi', 'no':14, 'repoID':null},
+      {'type':'static', 'title':'保存并且退出', 'no':15, 'repoID':null},
+      {'type':'single', 'title':'命令x演示1', 'no':16, 'repoID':null},
+      {'type':'single', 'title':'命令x演示2', 'no':17, 'repoID':null}
+    ]},
+    {"type":"section", "title":"进入插入模式", "no":-1, "items":[
+      {'type':'static', 'title':'多种插入方式', 'no':18, 'repoID':null},
+      {'type':'single', 'title':'命令i和a', 'no':19, 'repoID':null},
+      {'type':'single', 'title':'命令I和A', 'no':20, 'repoID':null},
+      {'type':'single', 'title':'命令o和O', 'no':21, 'repoID':null}
+    ]},
+    {"type":"section", "title":"移动光标", "no":-1, "items":[
+      {'type':'static', 'title':'基本移动', 'no':22, 'repoID':null},
+      {'type':'single', 'title':'命令hjkl', 'no':23, 'repoID':null},
+      {'type':'single', 'title':'命令w和b', 'no':24, 'repoID':null},
+      {'type':'static', 'title':'快速移动', 'no':25, 'repoID':null},
+      {'type':'single', 'title':'命令0、^和$', 'no':26, 'repoID':null},
+      {'type':'single', 'title':'命令gg和G', 'no':27, 'repoID':null},
+      {'type':'single', 'title':'命令Ctrl-d', 'no':28, 'repoID':null}
+    ]},
+    {"type":"section", "title":"删除与撤销", "no":-1, "items":[
+      {'type':'static', 'title':'删除命令', 'no':29, 'repoID':null},
+      {'type':'single', 'title':'命令x、dw和dd', 'no':30, 'repoID':null},
+      {'type':'static', 'title':'撤销命令', 'no':31, 'repoID':null},
+      {'type':'single', 'title':'命令u和Ctrl-r', 'no':32, 'repoID':null}
+    ]}
+  ]
+}; 
+$(function() {
+  main("/vim", info);
+});
+</script>
+</html>

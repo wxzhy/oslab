@@ -1,0 +1,43 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="user-scalable=no">
+</head>
+<body>
+</body>
+
+<script src="/scripts/cdload.js"></script>
+<script>
+let cJson = {"type":"index", "title":"linux 文件权限", "items":[
+    {"type":"static", "title":"学习目标", "path":"@object.js"},
+    {"type":"index", "title":"基本概念", "items":[
+        {"type":"static", "title":"简介", "path":"concept/@intro.js"},
+        {"type":"static", "title":"权限类别", "path":"concept/@rwx.js"},
+        {"type":"static", "title":"用户类别", "path":"concept/@user.js"},
+        {"type":"dynamic", "title":"实例", "path":"concept/@demo.js"},
+        {"type":"static", "title":"八进制数表示", "path":"concept/@oct.js"}
+    ]},
+    {"type":"index", "title":"ls 命令", "items":[
+        {"type":"static", "title":"-l 选项", "path":"ls/@option.js"},
+        {"type":"dynamic", "title":"输出格式", "path":"ls/@format.js"},
+        {"type":"dynamic", "title":"系统文件", "path":"ls/@sys.js"}
+    ]},
+    {"type":"index", "title":"chmod 命令", "items":[
+        {"type":"static", "title":"命令语法", "path":"chmod/@syntax.js"},
+        {"type":"static", "title":"用符号表示权限", "path":"chmod/@symbol.js"},
+        {"type":"static", "title":"权限表示的例子", "path":"chmod/@ex.js"},
+        {"type":"static", "title":"用数字表示权限", "path":"chmod/@ocd.js"},
+        {"type":"dynamic", "title":"演示", "path":"chmod/@demo.js"}
+    ]},
+    {"type":"index", "title":"可执行的脚本", "items":[
+        {"type":"static", "title":"脚本文件", "path":"script/@x.js"},
+        {"type":"dynamic", "title":"shell 脚本", "path":"script/@sh.js"},
+        {"type":"dynamic", "title":"python 脚本", "path":"script/@python.js"}
+    ]}
+]}; 
+cdload(function() {
+    cdplay(cJson);
+});
+</script>
+</html>

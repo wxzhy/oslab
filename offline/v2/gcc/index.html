@@ -1,0 +1,54 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<!-- 
+ + player.css在最前面
+   - 首先设定border-box
+ + player.js在最前面
+   - player.js加载缺省的prism.css 
+   - player.css中prism.css覆盖缺省值
+-->
+<script src="/scripts/old.player.js"></script>
+<link type="text/css" rel="stylesheet" href="/scripts/old.player.css">
+</head>
+<body>
+</body>
+<script>
+var info = {
+  'type':'book',
+  'title':'gcc入门',
+  'items':[
+    {'type':'static', 'title':'课程概述', 'no':0, 'repoID':null},
+    {"type":"section", "title":"基本用法", "no":-1, "items":[
+      {'type':'static', 'title':'编译文件', 'no':1, 'repoID':null},
+      {'type':'single', 'title':'编译演示', 'no':2, 'repoID':null},
+      {'type':'static', 'title':'运行程序', 'no':3, 'repoID':null},
+      {'type':'static', 'title':'PATH环境变量', 'no':4, 'repoID':null},
+      {'type':'single', 'title':'运行演示', 'no':5, 'repoID':null}
+    ]},
+    {"type":"section", "title":"环境变量与安全", "no":-1, "items":[
+      {'type':'static', 'title':'常见问题', 'no':6, 'repoID':null},
+      {'type':'static', 'title':'人性化设计', 'no':7, 'repoID':null},
+      {'type':'static', 'title':'提高安全性', 'no':8, 'repoID':null},
+      {'type':'static', 'title':'安全演示说明', 'no':9, 'repoID':null},
+      {'type':'single', 'title':'安全演示', 'no':10, 'repoID':null}
+    ]},
+    {"type":"section", "title":"编译多个文件", "no":-1, "items":[
+      {'type':'static', 'title':'编译与链接', 'no':11, 'repoID':null},
+      {'type':'static', 'title':'快捷操作', 'no':12, 'repoID':null},
+      {'type':'tabs', 'title':'编译演示', 'no':13, 'repoID':null}
+    ]},
+    {"type":"section", "title":"与库链接", "no":-1, "items":[
+      {'type':'static', 'title':'基本概念', 'no':14, 'repoID':null},
+      {'type':'static', 'title':'常见函数库', 'no':15, 'repoID':null},
+      {'type':'static', 'title':'链接选项', 'no':16, 'repoID':null},
+      {'type':'single', 'title':'链接演示', 'no':17, 'repoID':null}
+    ]}
+  ]
+}; 
+$(function() {
+  main("/gcc", info);
+});
+</script>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="user-scalable=no">
+</head>
+<body>
+</body>
+
+<script src="/scripts/cdload.js"></script>
+<script>
+let cJson = {"type":"index", "title":"git 的基本使用", "items":[
+    {"type":"static", "title":"注册账号", "path":"@gitee.js"},
+    {"type":"dynamic", "title":"配置", "path":"@config.js"},
+    {"type":"dynamic", "title":"复制仓库", "path":"@clone.js"},
+    {"type":"dynamic", "title":"新增文件 hello.c", "path":"@add_hello.js"},
+    {"type":"dynamic", "title":"保存 hello.c", "path":"@save_hello.js"},
+    {"type":"dynamic", "title":"保存用户密码", "path":"@passwd.js"}
+]}; 
+cdload(function() {
+    cdplay(cJson);
+});
+</script>
+</html>

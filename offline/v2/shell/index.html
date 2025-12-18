@@ -1,0 +1,55 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<!-- 
+ + player.css在最前面
+   - 首先设定border-box
+ + player.js在最前面
+   - player.js加载缺省的prism.css 
+   - player.css中prism.css覆盖缺省值
+-->
+<script src="/scripts/old.player.js"></script>
+<link type="text/css" rel="stylesheet" href="/scripts/old.player.css">
+</head>
+<body>
+</body>
+<script>
+var info = {
+  'type':'book',
+  'title':'Linux命令行入门',
+  'items':[
+    {'type':'static', 'title':'课程概述', 'no':0, 'repoID':null},
+    {"type":"section", "title":"Shell简介", "no":-1, "items":[
+    ]},
+    {"type":"section", "title":"文件系统", "no":-1, "items":[
+      {'type':'static', 'title':'简介', 'no':1, 'repoID':null},
+      {'type':'static', 'title':'Windows文件系统', 'no':2, 'repoID':null},
+      {'type':'static', 'title':'Linux文件系统', 'no':3, 'repoID':null}
+    ]},
+    {"type":"section", "title":"目录管理", "no":-1, "items":[
+      {'type':'static', 'title':'命令概述', 'no':4, 'repoID':null},
+      {'type':'single', 'title':'ls命令', 'no':5, 'repoID':null},
+      {'type':'single', 'title':'cd命令', 'no':6, 'repoID':null},
+      {'type':'static', 'title':'用户主目录', 'no':7, 'repoID':null},
+      {'type':'single', 'title':'cd ~命令', 'no':8, 'repoID':null},
+      {'type':'single', 'title':'浏览目录', 'no':9, 'repoID':null},
+      {'type':'single', 'title':'mkdir命令', 'no':10, 'repoID':null}
+    ]},
+    {"type":"section", "title":"文件操作", "no":-1, "items":[
+      {'type':'static', 'title':'touch命令', 'no':11, 'repoID':null},
+      {'type':'static', 'title':'cat命令', 'no':12, 'repoID':null},
+      {'type':'static', 'title':'cp命令', 'no':13, 'repoID':null},
+      {'type':'single', 'title':'复制文件', 'no':14, 'repoID':null},
+      {'type':'static', 'title':'rm命令', 'no':15, 'repoID':null},
+      {'type':'single', 'title':'复制删除目录', 'no':16, 'repoID':null},
+      {'type':'static', 'title':'mv命令', 'no':17, 'repoID':null},
+      {'type':'single', 'title':'移动文件', 'no':18, 'repoID':null}
+    ]}
+  ]
+}; 
+$(function() {
+  main("/shell", info);
+});
+</script>
+</html>

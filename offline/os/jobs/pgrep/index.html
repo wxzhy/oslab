@@ -1,0 +1,23 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="user-scalable=no">
+</head>
+<body>
+</body>
+
+<script src="/scripts/cdload.js"></script>
+<script>
+let cJson = {"type":"index", "title":"并行 grep", "items":[
+    {"type":"static", "title":"课程目标", "path":"@object.js"},
+    {"type":"dynamic", "title":"串行的 grep", "path":"@serial.js"},
+    {"type":"dynamic", "title":"任务队列", "path":"taskq/@this.js"},
+    {"type":"dynamic", "title":"并行的 grep", "path":"@parallel.js"},
+    {"type":"dynamic", "title":"命令演示", "path":"@demo.js"}
+]}; 
+cdload(function() {
+    cdplay(cJson);
+});
+</script>
+</html>

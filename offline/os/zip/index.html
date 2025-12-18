@@ -1,0 +1,31 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="user-scalable=no">
+</head>
+<body>
+</body>
+
+<script src="/scripts/cdload.js"></script>
+<script>
+let cJson = {"type":"index", "title":"归档和压缩", "items":[
+    {"type":"static", "title":"学习目标", "path":"@object.js"},
+    {"type":"index", "title":"基本概念", "items":[
+        {"type":"dynamic", "title":"归档和压缩", "path":"concept/zip/@this.js"},
+        {"type":"dynamic", "title":"解包和解压", "path":"concept/unzip/@this.js"}
+    ]},
+    {"type":"index", "title":"tar 命令", "items":[
+        {"type":"static", "title":"命令格式", "path":"tar/@usage.js"},
+        {"type":"dynamic", "title":"打包", "path":"tar/@pack.js"},
+        {"type":"dynamic", "title":"解包", "path":"tar/@unpack.js"},
+        {"type":"dynamic", "title":"目录", "path":"tar/@dir.js"}
+    ]},
+    {"type":"index", "title":"gzip 命令", "items":[
+    ]}
+]}; 
+cdload(function() {
+    cdplay(cJson);
+});
+</script>
+</html>
